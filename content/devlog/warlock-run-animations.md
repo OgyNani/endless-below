@@ -1,7 +1,7 @@
 ---
 title: Warlock Run Animations
 slug: warlock-run-animations
-date: 2026-11-06
+date: 2026-12-06
 tag: Animation
 summary: Warlock movement is finally in.
 cover: /assets/devlog/uploads/warlock-cover.png
