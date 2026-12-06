@@ -1,26 +1,26 @@
 ---
-title: Rogue Run Animations
-slug: rogue-run-animations
-date: 2026-11-23
+title: Warlock Run Animations
+slug: warlock-run-animations
+date: 2026-12-05
 tag: Animation
-summary: Rogue movement is finally in.
-cover: /assets/devlog/uploads/rogue-cover.png
+summary: Warlock movement is finally in.
+cover: /assets/devlog/uploads/warlock-cover.png
 published: true
 ---
 Both male and female versions now have their full run cycle in every direction.
 
-The lighter silhouette and quicker movement already give the class a much more agile feel in motion.
+The darker silhouette and floating details give the class a much more sinister feel in motion.
 
-Next: more classes, then basic attacks.
+Next: one final class, then we move on to attack animations.
 
 ### Side movement
 
 :::animation-pair
 title: 
-left: /assets/devlog/uploads/rogue-f-run-side.webp
+left: /assets/devlog/uploads/warlock-f-run-side.webp
 left_label: Female
 left_alt: 
-right: /assets/devlog/uploads/rogue-m-run-side.webp
+right: /assets/devlog/uploads/warlock-m-run-side.webp
 right_label: Male
 right_alt: 
 :::
@@ -29,10 +29,10 @@ right_alt:
 
 :::animation-pair
 title: 
-left: /assets/devlog/uploads/rogue-f-run-down.webp
+left: /assets/devlog/uploads/warlock-f-run-down.webp
 left_label: Female
 left_alt: 
-right: /assets/devlog/uploads/rogue-m-run-down.webp
+right: /assets/devlog/uploads/warlock-m-run-down.webp
 right_label: Male
 right_alt: 
 :::
@@ -41,10 +41,10 @@ right_alt:
 
 :::animation-pair
 title: 
-left: /assets/devlog/uploads/rogue-f-run-up.webp
+left: /assets/devlog/uploads/warlock-f-run-up.webp
 left_label: Female
 left_alt: 
-right: /assets/devlog/uploads/rogue-m-run-up.webp
+right: /assets/devlog/uploads/warlock-m-run-up.webp
 right_label: Male
 right_alt: 
 :::
