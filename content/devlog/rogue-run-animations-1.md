@@ -1,7 +1,7 @@
 ---
 title: Rogue Run Animations
 slug: rogue-run-animations
-date: 2026-10-23
+date: 2026-11-23
 tag: Animation
 summary: Rogue movement is finally in.
 cover: /assets/devlog/uploads/rogue-cover.png
