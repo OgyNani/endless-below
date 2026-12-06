@@ -1,7 +1,7 @@
 ---
 title: Warrior Run Animations
 slug: warrior-run-animations
-date: 2026-11-07
+date: 2026-12-07
 tag: Animation
 summary: Warrior movement is finally in.
 cover: /assets/devlog/uploads/warrior-cover.png
