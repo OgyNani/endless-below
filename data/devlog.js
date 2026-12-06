@@ -4,6 +4,27 @@
   var DATA = (global.EB_DATA = global.EB_DATA || {});
   DATA.devlog = [
   {
+    "id": "warrior-run-animations",
+    "date": "2026-12-07",
+    "title": "Warrior Run Animations",
+    "summary": "Warrior movement is finally in.",
+    "tag": "Animation",
+    "tags": [
+      "Animation"
+    ],
+    "href": "/devlog/#warrior-run-animations",
+    "bodyHtml": "<p>Both male and female versions now have their full run cycle in every direction.</p>\n<p>And with that, the run animations for all classes are complete.</p>\n<p>This wraps up the movement pass for the full roster.</p>\n<p>Next, we’re moving on to attack animations and bringing the combat itself to life.</p>\n<h3>Side movement</h3>\n<section class=\"devlog-pair\"><div class=\"devlog-pair__grid\"><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-f-run-side.webp\" alt=\"Female\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Female</figcaption></figure><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-m-run-side.webp\" alt=\"Male\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Male</figcaption></figure></div></section>\n<h3>Down movement</h3>\n<section class=\"devlog-pair\"><div class=\"devlog-pair__grid\"><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-f-run-down.webp\" alt=\"Female\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Female</figcaption></figure><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-m-run-down.webp\" alt=\"Male\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Male</figcaption></figure></div></section>\n<h3>Up movement</h3>\n<section class=\"devlog-pair\"><div class=\"devlog-pair__grid\"><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-f-run-up.webp\" alt=\"Female\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Female</figcaption></figure><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-m-run-up.webp\" alt=\"Male\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Male</figcaption></figure></div></section>",
+    "mock": false,
+    "hero": {
+      "src": "/assets/devlog/uploads/warrior-cover.png",
+      "label": "Warrior Run Animations",
+      "alt": "Warrior Run Animations",
+      "dims": "cover",
+      "ratio": "16x9",
+      "pixelArt": false
+    }
+  },
+  {
     "id": "warlock-run-animations",
     "date": "2026-12-06",
     "title": "Warlock Run Animations",
@@ -124,27 +145,6 @@
       "src": "/assets/devlog/uploads/paladin-cover.png",
       "label": "Paladin Run Animations",
       "alt": "Paladin Run Animations",
-      "dims": "cover",
-      "ratio": "16x9",
-      "pixelArt": false
-    }
-  },
-  {
-    "id": "warrior-run-animations",
-    "date": "2026-11-07",
-    "title": "Warrior Run Animations",
-    "summary": "Warrior movement is finally in.",
-    "tag": "Animation",
-    "tags": [
-      "Animation"
-    ],
-    "href": "/devlog/#warrior-run-animations",
-    "bodyHtml": "<p>Both male and female versions now have their full run cycle in every direction.</p>\n<p>And with that, the run animations for all classes are complete.</p>\n<p>This wraps up the movement pass for the full roster.</p>\n<p>Next, we’re moving on to attack animations and bringing the combat itself to life.</p>\n<h3>Side movement</h3>\n<section class=\"devlog-pair\"><div class=\"devlog-pair__grid\"><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-f-run-side.webp\" alt=\"Female\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Female</figcaption></figure><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-m-run-side.webp\" alt=\"Male\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Male</figcaption></figure></div></section>\n<h3>Down movement</h3>\n<section class=\"devlog-pair\"><div class=\"devlog-pair__grid\"><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-f-run-down.webp\" alt=\"Female\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Female</figcaption></figure><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-m-run-down.webp\" alt=\"Male\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Male</figcaption></figure></div></section>\n<h3>Up movement</h3>\n<section class=\"devlog-pair\"><div class=\"devlog-pair__grid\"><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-f-run-up.webp\" alt=\"Female\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Female</figcaption></figure><figure class=\"devlog-pair__cell\"><div class=\"devlog-pair__stage\"><img class=\"devlog-media__img\" src=\"/assets/devlog/uploads/warrior-m-run-up.webp\" alt=\"Male\" loading=\"lazy\" decoding=\"async\" width=\"32\" height=\"32\" style=\"--native-w:32;--native-h:32\"></div><figcaption class=\"devlog-pair__label\">Male</figcaption></figure></div></section>",
-    "mock": false,
-    "hero": {
-      "src": "/assets/devlog/uploads/warrior-cover.png",
-      "label": "Warrior Run Animations",
-      "alt": "Warrior Run Animations",
       "dims": "cover",
       "ratio": "16x9",
       "pixelArt": false
